@@ -1,0 +1,14 @@
+{
+  "name": "midad-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "مِداد — static studio website (HTML/CSS/JS)",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "lint": "html-validate index.html",
+    "smoke": "bash scripts/smoke.sh"
+  },
+  "devDependencies": {
+    "html-validate": "^8.24.0"
+  }
+}
